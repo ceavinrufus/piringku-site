@@ -15,21 +15,23 @@ nav a{margin-right:16px}</style>
 <nav><a href="#en">English</a><a href="#id">Bahasa Indonesia</a></nav>
 <section class="lang" id="en" lang="en">
 <h1>Piringku privacy policy</h1>
-<p class="sub">Effective 16 December 2026</p>
-<p>Piringku is an Android meal tracker for Indonesian food, made by Ceavin Rufus De Prayer Purba. This policy explains what the app does with your data. Piringku has no accounts, shows no ads, and does not sell or share your data for advertising.</p>
+<p class="sub">Effective 17 December 2026</p>
+<p>Piringku is an Android meal tracker for Indonesian food, made by Ceavin Rufus De Prayer Purba. This policy explains what the app does with your data. Piringku shows no ads and does not sell or share your data for advertising.</p>
 
 <h2>Stored on your phone</h2>
-<p>Your meals, water, foods you create, daily targets and settings are stored in the app's private storage on your phone. The food database is bundled with the app. The most recent meal photo is kept on the phone only while you review the meal and is replaced by the next one. This data is not uploaded to any server run by Piringku; there is no such server.</p>
+<p>Your meals, water, foods you create, daily targets and settings are stored in the app's private storage on your phone. The food database is bundled with the app. The most recent meal photo is kept on the phone only while you review the meal and is replaced by the next one. This data is not uploaded to Piringku's server. Your meals, macro targets and Health Connect data stay on your phone.</p>
 <p><strong>Your profile.</strong> To calculate your daily targets, setup asks for your sex, birth year, height, weight, activity level and goal. These answers are stored only in the app's private storage on your phone, and in your own Android backup if backup is on. They are not sent to Gemini, to Piringku, or to anyone else. If setup fills in your weight from Health Connect, that weight is used only on your phone.</p>
 <p><strong>Android backup (optional).</strong> If backup is turned on in your phone's settings, Android periodically copies your meals, water, foods you create, targets, profile answers, settings, language choice and today's photo scan count to your Google account, so they can be restored when you set up a new phone or reinstall Piringku from Google Play. Android stores this backup in your Google account, encrypted, and on Android 9 or newer end-to-end encrypted when your phone has a screen lock. Meal photos, crash data and device identifiers are not included. Piringku cannot read this backup. You control it in your phone's backup settings, and Google deletes it when you turn backup off or delete it from your Google account. Health Connect data is backed up separately by Android, if you allow it.</p>
 
 <h2>Food recognition with Google Gemini</h2>
-<p>When you take or choose a meal photo, photograph a nutrition label, or type a quick note, Piringku sends that photo or text to Google's Gemini model through Firebase AI Logic to identify the food and estimate portions. Nothing else is sent with it: no name, no health data, no meal history.</p>
+<p>When you take or choose a meal photo, photograph a nutrition label, or type a quick note, Piringku sends that photo or text to Piringku's server, hosted on Cloudflare. The server forwards it to Google's Gemini API to identify the food and estimate portions. The server does not forward your name, email address or account ID to Gemini, and no health data or meal history is sent with it.</p>
+<p><strong>Google sign-in.</strong> Before your first analysis, you sign in with your Google account through Firebase Authentication. Firebase Authentication keeps your account ID, email address and name to identify your account. Each request to Piringku's server carries your sign-in token and your phone's time zone, so the server can apply your account's daily limits. You can sign out at any time in the app.</p>
 <ul>
 <li>Google processes this content under the <a href="https://ai.google.dev/gemini-api/terms">Gemini API Additional Terms of Service</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</li>
 <li>Piringku currently uses Google's no-cost Gemini tier. Under those terms Google may use submitted content to improve its products, and human reviewers may read it after Google disconnects it from the app's account. Only photograph your food, and do not include people, documents or other personal information in the photo or note.</li>
 <li>To protect the service from abuse, Firebase App Check confirms that requests come from a genuine copy of the app on a genuine device, using Google Play Integrity. This sends device and app integrity signals to Google, not your content.</li>
-<li>Photo and label scans are limited per day so the shared service stays available to everyone.</li>
+<li>Photo and note analyses are limited per account per day so the shared service stays available to everyone.</li>
+<li><strong>What the server keeps.</strong> For each account, Piringku's server on Cloudflare keeps only the account ID, how many photo and note analyses were run that day, and the time zone those days are counted in. It does not keep your photos, notes or analysis results, and it does not keep your email address.</li>
 </ul>
 
 <h2>Health Connect</h2>
@@ -47,7 +49,7 @@ nav a{margin-right:16px}</style>
 <p>Release versions of Piringku use Firebase Crashlytics to report crashes. A crash report contains the stack trace, app version, device model, operating system version, and a random installation identifier. It contains no photos, meals, notes or health data. Crashlytics keeps crash data for 90 days (<a href="https://firebase.google.com/support/privacy">Firebase privacy information</a>).</p>
 
 <h2>Security and retention</h2>
-<p>Everything Piringku sends over the network uses encrypted HTTPS connections. Data on your phone stays until you delete it in the app or uninstall Piringku; uninstalling removes it all. Data you wrote to Health Connect stays there until you delete it in Health Connect. Because there are no accounts, Piringku holds no data about you that could be requested or deleted separately.</p>
+<p>Everything Piringku sends over the network uses encrypted HTTPS connections. Data on your phone stays until you delete it in the app or uninstall Piringku; uninstalling removes it all. Data you wrote to Health Connect stays there until you delete it in Health Connect. To have your Google sign-in account and the account data held by Firebase Authentication and Piringku's server deleted, email <a href="mailto:ceavin.dev@gmail.com">ceavin.dev@gmail.com</a>.</p>
 
 <h2>Children</h2>
 <p>Piringku is not directed at children under 13 and does not knowingly collect data from them.</p>
@@ -57,21 +59,23 @@ nav a{margin-right:16px}</style>
 </section>
 <section class="lang" id="id" lang="id">
 <h1>Kebijakan privasi Piringku</h1>
-<p class="sub">Berlaku sejak 16 Desember 2026</p>
-<p>Piringku adalah aplikasi Android pencatat makanan Indonesia, dibuat oleh Ceavin Rufus De Prayer Purba. Kebijakan ini menjelaskan apa yang dilakukan aplikasi dengan datamu. Piringku tidak memakai akun, tidak menampilkan iklan, dan tidak menjual atau membagikan datamu untuk iklan.</p>
+<p class="sub">Berlaku sejak 17 Desember 2026</p>
+<p>Piringku adalah aplikasi Android pencatat makanan Indonesia, dibuat oleh Ceavin Rufus De Prayer Purba. Kebijakan ini menjelaskan apa yang dilakukan aplikasi dengan datamu. Piringku tidak menampilkan iklan dan tidak menjual atau membagikan datamu untuk iklan.</p>
 
 <h2>Tersimpan di ponselmu</h2>
-<p>Catatan makanan, air minum, makanan buatanmu, target harian, dan pengaturan disimpan di penyimpanan pribadi aplikasi di ponselmu. Basis data makanan sudah ada di dalam aplikasi. Foto makanan terakhir hanya disimpan di ponsel selama kamu meninjau makanan dan diganti oleh foto berikutnya. Data ini tidak diunggah ke server Piringku; server seperti itu tidak ada.</p>
+<p>Catatan makanan, air minum, makanan buatanmu, target harian, dan pengaturan disimpan di penyimpanan pribadi aplikasi di ponselmu. Basis data makanan sudah ada di dalam aplikasi. Foto makanan terakhir hanya disimpan di ponsel selama kamu meninjau makanan dan diganti oleh foto berikutnya. Data ini tidak diunggah ke server Piringku. Catatan makanan, target makromu, dan data Health Connect tetap ada di ponselmu.</p>
 <p><strong>Profil kamu.</strong> Untuk menghitung target harianmu, penyiapan awal menanyakan jenis kelamin, tahun lahir, tinggi badan, berat badan, tingkat aktivitas, dan tujuanmu. Jawaban ini hanya disimpan di penyimpanan pribadi aplikasi di ponselmu, dan di cadangan Android milikmu jika cadangan aktif. Jawaban ini tidak dikirim ke Gemini, ke Piringku, atau ke pihak lain. Jika penyiapan mengisi berat badanmu dari Health Connect, berat itu hanya dipakai di ponselmu.</p>
 <p><strong>Cadangan Android (opsional).</strong> Jika cadangan aktif di pengaturan ponselmu, Android secara berkala menyalin catatan makanan, air minum, makanan buatanmu, target, jawaban profil, pengaturan, pilihan bahasa, dan jumlah pindai foto hari ini ke akun Google-mu, agar bisa dipulihkan saat kamu menyiapkan ponsel baru atau memasang ulang Piringku dari Google Play. Android menyimpan cadangan ini di akun Google-mu dalam bentuk terenkripsi, dan di Android 9 atau lebih baru terenkripsi ujung ke ujung jika ponselmu memakai kunci layar. Foto makanan, data crash, dan ID perangkat tidak ikut dicadangkan. Piringku tidak bisa membaca cadangan ini. Kamu mengaturnya di pengaturan cadangan ponsel, dan Google menghapusnya saat kamu mematikan cadangan atau menghapusnya dari akun Google-mu. Data Health Connect dicadangkan terpisah oleh Android, jika kamu mengizinkannya.</p>
 
 <h2>Pengenalan makanan dengan Google Gemini</h2>
-<p>Saat kamu memotret atau memilih foto makanan, memotret label gizi, atau mengetik catatan singkat, Piringku mengirim foto atau teks itu ke model Gemini milik Google melalui Firebase AI Logic untuk mengenali makanan dan memperkirakan porsi. Tidak ada data lain yang ikut terkirim: tanpa nama, tanpa data kesehatan, tanpa riwayat makan.</p>
+<p>Saat kamu memotret atau memilih foto makanan, memotret label gizi, atau mengetik catatan singkat, Piringku mengirim foto atau teks itu ke server Piringku yang dihosting di Cloudflare. Server itu meneruskannya ke Gemini API milik Google untuk mengenali makanan dan memperkirakan porsi. Server tidak meneruskan nama, alamat email, atau ID akunmu ke Gemini, dan tidak ada data kesehatan atau riwayat makan yang ikut terkirim.</p>
+<p><strong>Masuk dengan Google.</strong> Sebelum analisis pertamamu, kamu masuk dengan akun Google melalui Firebase Authentication. Firebase Authentication menyimpan ID akun, alamat email, dan namamu untuk mengenali akunmu. Setiap permintaan ke server Piringku membawa token masukmu dan zona waktu ponselmu, agar server bisa menerapkan batas harian akunmu. Kamu bisa keluar kapan saja di aplikasi.</p>
 <ul>
 <li>Google memproses konten ini berdasarkan <a href="https://ai.google.dev/gemini-api/terms">Ketentuan Tambahan Gemini API</a> dan <a href="https://policies.google.com/privacy?hl=id">Kebijakan Privasi Google</a>.</li>
 <li>Saat ini Piringku memakai tingkat Gemini tanpa biaya dari Google. Berdasarkan ketentuan tersebut, Google dapat memakai konten yang dikirim untuk meningkatkan produknya, dan peninjau manusia dapat membacanya setelah Google memutus kaitannya dengan akun aplikasi. Potret makananmu saja, dan jangan sertakan orang, dokumen, atau informasi pribadi lain di foto atau catatan.</li>
 <li>Untuk melindungi layanan dari penyalahgunaan, Firebase App Check memastikan permintaan datang dari aplikasi asli di perangkat asli, memakai Google Play Integrity. Ini mengirim sinyal integritas perangkat dan aplikasi ke Google, bukan kontenmu.</li>
-<li>Pindai foto dan label dibatasi per hari agar layanan bersama tetap tersedia untuk semua orang.</li>
+<li>Analisis foto dan catatan dibatasi per akun per hari agar layanan bersama tetap tersedia untuk semua orang.</li>
+<li><strong>Yang disimpan server.</strong> Untuk setiap akun, server Piringku di Cloudflare hanya menyimpan ID akun, jumlah analisis foto dan catatan yang dijalankan hari itu, serta zona waktu yang dipakai untuk menghitung hari tersebut. Server tidak menyimpan foto, catatan, atau hasil analisismu, dan tidak menyimpan alamat emailmu.</li>
 </ul>
 
 <h2>Health Connect</h2>
@@ -89,7 +93,7 @@ nav a{margin-right:16px}</style>
 <p>Versi rilis Piringku memakai Firebase Crashlytics untuk melaporkan crash. Laporan crash berisi stack trace, versi aplikasi, model perangkat, versi sistem operasi, dan ID instalasi acak. Laporan ini tidak berisi foto, makanan, catatan, atau data kesehatan. Crashlytics menyimpan data crash selama 90 hari (<a href="https://firebase.google.com/support/privacy">informasi privasi Firebase</a>).</p>
 
 <h2>Keamanan dan penyimpanan</h2>
-<p>Semua yang dikirim Piringku lewat jaringan memakai koneksi HTTPS terenkripsi. Data di ponselmu tetap ada sampai kamu menghapusnya di aplikasi atau meng-uninstall Piringku; uninstall menghapus semuanya. Data yang ditulis ke Health Connect tetap ada di sana sampai kamu menghapusnya di Health Connect. Karena tidak ada akun, Piringku tidak menyimpan data tentangmu yang bisa diminta atau dihapus secara terpisah.</p>
+<p>Semua yang dikirim Piringku lewat jaringan memakai koneksi HTTPS terenkripsi. Data di ponselmu tetap ada sampai kamu menghapusnya di aplikasi atau meng-uninstall Piringku; uninstall menghapus semuanya. Data yang ditulis ke Health Connect tetap ada di sana sampai kamu menghapusnya di Health Connect. Untuk meminta agar akun masuk Google-mu serta data akun yang disimpan Firebase Authentication dan server Piringku dihapus, kirim email ke <a href="mailto:ceavin.dev@gmail.com">ceavin.dev@gmail.com</a>.</p>
 
 <h2>Anak-anak</h2>
 <p>Piringku tidak ditujukan untuk anak di bawah 13 tahun dan tidak dengan sengaja mengumpulkan data dari mereka.</p>
