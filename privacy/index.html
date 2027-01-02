@@ -25,12 +25,12 @@ nav a{margin-right:16px}</style>
 
 <h2>Food recognition with Google Gemini</h2>
 <p>When you take or choose a meal photo, photograph a nutrition label, type a quick note, or ask AI to estimate a food you name, Piringku sends that photo or text to Piringku's server, hosted on Cloudflare. The server forwards it to Google's Gemini API to identify the food and estimate portions or nutrition. The server does not forward your name, email address or account ID to Gemini, and no health data or meal history is sent with it.</p>
-<p><strong>Google sign-in.</strong> Before your first analysis, you sign in with your Google account through Firebase Authentication. Firebase Authentication keeps your account ID, email address and name to identify your account. Each request to Piringku's server carries your sign-in token and your phone's time zone, so the server can apply your account's daily limits. You can sign out at any time in the app.</p>
+<p><strong>Google sign-in.</strong> Before your first analysis, you sign in with your Google account through Firebase Authentication. Firebase Authentication keeps your account ID, email address and name to identify your account. Each request to Piringku's server carries your sign-in token and your phone's time zone, so the server can apply your account's usage limits. You can sign out at any time in the app.</p>
 <ul>
 <li>Google processes this content under the <a href="https://ai.google.dev/gemini-api/terms">Gemini API Additional Terms of Service</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</li>
 <li>Piringku currently uses Google's no-cost Gemini tier. Under those terms Google may use submitted content to improve its products, and human reviewers may read it after Google disconnects it from the app's account. Only photograph your food, and do not include people, documents or other personal information in the photo or note.</li>
 <li>To protect the service from abuse, Firebase App Check confirms that requests come from a genuine copy of the app on a genuine device, using Google Play Integrity. This sends device and app integrity signals to Google, not your content.</li>
-<li>Photo and note analyses are limited per account per day so the shared service stays available to everyone.</li>
+<li>Photo and note analyses are limited per account per day, and AI nutrition estimates to a small number per account in total, so the shared service stays available to everyone.</li>
 <li><strong>What the server keeps.</strong> For each account, Piringku's server on Cloudflare keeps only the account ID, how many photo and note analyses were run that day, and the time zone those days are counted in. It does not keep your photos, notes or analysis results, and it does not keep your email address.</li>
 </ul>
 
@@ -55,10 +55,10 @@ nav a{margin-right:16px}</style>
 <h2>Deleting your account</h2>
 <p>If you signed in to Piringku with Google, you can delete that account and the data linked to it in either of these ways:</p>
 <ol>
-<li><strong>In the app:</strong> open Piringku and go to <strong>Settings → Account → Delete account</strong>, then confirm. This immediately deletes your Firebase Authentication account and the daily scan-count record Piringku's server keeps for it. Your food log stays on your phone unless you clear the app's data or uninstall Piringku.</li>
+<li><strong>In the app:</strong> open Piringku and go to <strong>Settings → Account → Delete account</strong>, then confirm. This immediately deletes your Firebase Authentication account and the usage-count record Piringku's server keeps for it. Your food log stays on your phone unless you clear the app's data or uninstall Piringku.</li>
 <li><strong>By email:</strong> email <a href="mailto:ceavin.dev@gmail.com?subject=Delete%20Piringku%20account">ceavin.dev@gmail.com</a> from the Google email address you signed in with, with the subject <strong>Delete Piringku account</strong>. The request is completed within 30 days.</li>
 </ol>
-<p><strong>What is deleted:</strong> your Firebase Authentication account (email address, name and user ID) and your daily scan-count record on Piringku's server. <strong>What is kept:</strong> your food log and other data on your phone, until you delete them or uninstall Piringku, and any anonymized crash reports in Firebase Crashlytics, which expire automatically after 90 days and are not linked to your account.</p>
+<p><strong>What is deleted:</strong> your Firebase Authentication account (email address, name and user ID) and your usage-count record on Piringku's server. <strong>What is kept:</strong> your food log and other data on your phone, until you delete them or uninstall Piringku, and any anonymized crash reports in Firebase Crashlytics, which expire automatically after 90 days and are not linked to your account.</p>
 </section>
 
 <h2>Children</h2>
@@ -79,12 +79,12 @@ nav a{margin-right:16px}</style>
 
 <h2>Pengenalan makanan dengan Google Gemini</h2>
 <p>Saat kamu memotret atau memilih foto makanan, memotret label gizi, mengetik catatan singkat, atau meminta AI memperkirakan gizi makanan yang kamu sebutkan namanya, Piringku mengirim foto atau teks itu ke server Piringku yang dihosting di Cloudflare. Server itu meneruskannya ke Gemini API milik Google untuk mengenali makanan dan memperkirakan porsi atau gizinya. Server tidak meneruskan nama, alamat email, atau ID akunmu ke Gemini, dan tidak ada data kesehatan atau riwayat makan yang ikut terkirim.</p>
-<p><strong>Masuk dengan Google.</strong> Sebelum analisis pertamamu, kamu masuk dengan akun Google melalui Firebase Authentication. Firebase Authentication menyimpan ID akun, alamat email, dan namamu untuk mengenali akunmu. Setiap permintaan ke server Piringku membawa token masukmu dan zona waktu ponselmu, agar server bisa menerapkan batas harian akunmu. Kamu bisa keluar kapan saja di aplikasi.</p>
+<p><strong>Masuk dengan Google.</strong> Sebelum analisis pertamamu, kamu masuk dengan akun Google melalui Firebase Authentication. Firebase Authentication menyimpan ID akun, alamat email, dan namamu untuk mengenali akunmu. Setiap permintaan ke server Piringku membawa token masukmu dan zona waktu ponselmu, agar server bisa menerapkan batas pemakaian akunmu. Kamu bisa keluar kapan saja di aplikasi.</p>
 <ul>
 <li>Google memproses konten ini berdasarkan <a href="https://ai.google.dev/gemini-api/terms">Ketentuan Tambahan Gemini API</a> dan <a href="https://policies.google.com/privacy?hl=id">Kebijakan Privasi Google</a>.</li>
 <li>Saat ini Piringku memakai tingkat Gemini tanpa biaya dari Google. Berdasarkan ketentuan tersebut, Google dapat memakai konten yang dikirim untuk meningkatkan produknya, dan peninjau manusia dapat membacanya setelah Google memutus kaitannya dengan akun aplikasi. Potret makananmu saja, dan jangan sertakan orang, dokumen, atau informasi pribadi lain di foto atau catatan.</li>
 <li>Untuk melindungi layanan dari penyalahgunaan, Firebase App Check memastikan permintaan datang dari aplikasi asli di perangkat asli, memakai Google Play Integrity. Ini mengirim sinyal integritas perangkat dan aplikasi ke Google, bukan kontenmu.</li>
-<li>Analisis foto dan catatan dibatasi per akun per hari agar layanan bersama tetap tersedia untuk semua orang.</li>
+<li>Analisis foto dan catatan dibatasi per akun per hari, dan perkiraan gizi AI dibatasi jumlah totalnya per akun, agar layanan bersama tetap tersedia untuk semua orang.</li>
 <li><strong>Yang disimpan server.</strong> Untuk setiap akun, server Piringku di Cloudflare hanya menyimpan ID akun, jumlah analisis foto dan catatan yang dijalankan hari itu, serta zona waktu yang dipakai untuk menghitung hari tersebut. Server tidak menyimpan foto, catatan, atau hasil analisismu, dan tidak menyimpan alamat emailmu.</li>
 </ul>
 
@@ -109,10 +109,10 @@ nav a{margin-right:16px}</style>
 <h2>Menghapus akunmu</h2>
 <p>Jika kamu masuk ke Piringku dengan Google, kamu bisa menghapus akun itu beserta data yang terkait dengannya melalui salah satu cara berikut:</p>
 <ol>
-<li><strong>Di aplikasi:</strong> buka Piringku, masuk ke <strong>Pengaturan → Akun → Hapus akun</strong>, lalu konfirmasi. Ini langsung menghapus akun Firebase Authentication-mu dan catatan jumlah pindai harian yang disimpan server Piringku untuk akun itu. Catatan makananmu tetap ada di ponselmu kecuali kamu menghapus data aplikasi atau meng-uninstall Piringku.</li>
+<li><strong>Di aplikasi:</strong> buka Piringku, masuk ke <strong>Pengaturan → Akun → Hapus akun</strong>, lalu konfirmasi. Ini langsung menghapus akun Firebase Authentication-mu dan catatan jumlah pemakaian yang disimpan server Piringku untuk akun itu. Catatan makananmu tetap ada di ponselmu kecuali kamu menghapus data aplikasi atau meng-uninstall Piringku.</li>
 <li><strong>Lewat email:</strong> kirim email ke <a href="mailto:ceavin.dev@gmail.com?subject=Delete%20Piringku%20account">ceavin.dev@gmail.com</a> dari alamat email Google yang kamu pakai untuk masuk, dengan subjek <strong>Delete Piringku account</strong>. Permintaan diselesaikan dalam 30 hari.</li>
 </ol>
-<p><strong>Yang dihapus:</strong> akun Firebase Authentication-mu (alamat email, nama, dan ID pengguna) serta catatan jumlah pindai harianmu di server Piringku. <strong>Yang tetap disimpan:</strong> catatan makanan dan data lain di ponselmu, sampai kamu menghapusnya atau meng-uninstall Piringku, serta laporan crash anonim di Firebase Crashlytics (jika ada), yang otomatis kedaluwarsa setelah 90 hari dan tidak terkait dengan akunmu.</p>
+<p><strong>Yang dihapus:</strong> akun Firebase Authentication-mu (alamat email, nama, dan ID pengguna) serta catatan jumlah pemakaianmu di server Piringku. <strong>Yang tetap disimpan:</strong> catatan makanan dan data lain di ponselmu, sampai kamu menghapusnya atau meng-uninstall Piringku, serta laporan crash anonim di Firebase Crashlytics (jika ada), yang otomatis kedaluwarsa setelah 90 hari dan tidak terkait dengan akunmu.</p>
 </section>
 
 <h2>Anak-anak</h2>
